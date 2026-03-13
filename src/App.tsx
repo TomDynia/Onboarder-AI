@@ -70,10 +70,10 @@ export default function App() {
       case 0:
         return (
           <div className="space-y-6">
-            <div className="bg-indigo-50 border-l-4 border-indigo-500 p-6 rounded-r-xl">
-              <h2 className="text-2xl font-bold text-indigo-900 mb-2">Bonjour Stagiaire ! 👋</h2>
-              <p className="text-indigo-700">
-                Je suis <strong>Onboarder-AI</strong>. Mon objectif est de te préparer pour ta formation 
+            <div className="bg-blue-50 border-l-4 border-blue-600 p-6 rounded-r-xl">
+              <h2 className="text-2xl font-bold text-blue-900 mb-2">Bonjour Stagiaire ! 👋</h2>
+              <p className="text-blue-800">
+                Je suis ton <strong>Assistant Onboarding</strong>. Mon objectif est de te préparer pour ta formation 
                 <strong> IA & Automatisation</strong>. Nous allons configurer ensemble ton environnement de travail.
               </p>
             </div>
@@ -83,17 +83,17 @@ export default function App() {
               <div className="grid grid-cols-2 gap-4">
                 <button 
                   onClick={() => setOs('windows')}
-                  className={`flex flex-col items-center justify-center p-8 rounded-2xl border-2 transition-all ${os === 'windows' ? 'border-indigo-600 bg-indigo-50' : 'border-gray-200 hover:border-indigo-300 hover:bg-gray-50'}`}
+                  className={`flex flex-col items-center justify-center p-8 rounded-2xl border-2 transition-all ${os === 'windows' ? 'border-blue-600 bg-blue-50' : 'border-gray-200 hover:border-blue-300 hover:bg-gray-50'}`}
                 >
-                  <Monitor className={`w-12 h-12 mb-3 ${os === 'windows' ? 'text-indigo-600' : 'text-gray-400'}`} />
-                  <span className={`font-bold ${os === 'windows' ? 'text-indigo-900' : 'text-gray-600'}`}>Windows</span>
+                  <Monitor className={`w-12 h-12 mb-3 ${os === 'windows' ? 'text-blue-600' : 'text-gray-400'}`} />
+                  <span className={`font-bold ${os === 'windows' ? 'text-blue-900' : 'text-gray-600'}`}>Windows</span>
                 </button>
                 <button 
                   onClick={() => setOs('mac')}
-                  className={`flex flex-col items-center justify-center p-8 rounded-2xl border-2 transition-all ${os === 'mac' ? 'border-indigo-600 bg-indigo-50' : 'border-gray-200 hover:border-indigo-300 hover:bg-gray-50'}`}
+                  className={`flex flex-col items-center justify-center p-8 rounded-2xl border-2 transition-all ${os === 'mac' ? 'border-blue-600 bg-blue-50' : 'border-gray-200 hover:border-blue-300 hover:bg-gray-50'}`}
                 >
-                  <Apple className={`w-12 h-12 mb-3 ${os === 'mac' ? 'text-indigo-600' : 'text-gray-400'}`} />
-                  <span className={`font-bold ${os === 'mac' ? 'text-indigo-900' : 'text-gray-600'}`}>macOS</span>
+                  <Apple className={`w-12 h-12 mb-3 ${os === 'mac' ? 'text-blue-600' : 'text-gray-400'}`} />
+                  <span className={`font-bold ${os === 'mac' ? 'text-blue-900' : 'text-gray-600'}`}>macOS</span>
                 </button>
               </div>
             </div>
@@ -102,7 +102,7 @@ export default function App() {
               <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }}>
                 <button 
                   onClick={handleNext}
-                  className="w-full bg-indigo-600 text-white py-4 rounded-xl font-bold text-lg hover:bg-indigo-700 transition-colors flex items-center justify-center gap-2"
+                  className="w-full bg-blue-700 text-white py-4 rounded-xl font-bold text-lg hover:bg-blue-800 transition-colors flex items-center justify-center gap-2 shadow-lg shadow-blue-200"
                 >
                   C'est parti ! <ChevronRight className="w-5 h-5" />
                 </button>
@@ -122,8 +122,8 @@ export default function App() {
             <div className="grid gap-6">
               <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
                 <div className="flex items-start gap-4">
-                  <div className="bg-orange-100 p-3 rounded-xl">
-                    <Terminal className="w-6 h-6 text-orange-600" />
+                  <div className="bg-blue-50 p-3 rounded-xl">
+                    <Terminal className="w-6 h-6 text-blue-700" />
                   </div>
                   <div className="flex-1">
                     <h3 className="text-xl font-bold text-gray-900">Warp Terminal</h3>
@@ -132,7 +132,7 @@ export default function App() {
                       href="https://www.warp.dev/" 
                       target="_blank" 
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 mt-4 text-indigo-600 font-semibold hover:underline"
+                      className="inline-flex items-center gap-2 mt-4 text-blue-700 font-semibold hover:underline"
                     >
                       Télécharger Warp <ExternalLink className="w-4 h-4" />
                     </a>
@@ -142,7 +142,7 @@ export default function App() {
 
               <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
                 <div className="flex items-start gap-4">
-                  <div className="bg-blue-100 p-3 rounded-xl">
+                  <div className="bg-blue-50 p-3 rounded-xl">
                     <Code2 className="w-6 h-6 text-blue-600" />
                   </div>
                   <div className="flex-1">
@@ -152,7 +152,7 @@ export default function App() {
                       href="https://code.visualstudio.com/" 
                       target="_blank" 
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 mt-4 text-indigo-600 font-semibold hover:underline"
+                      className="inline-flex items-center gap-2 mt-4 text-blue-700 font-semibold hover:underline"
                     >
                       Télécharger VS Code <ExternalLink className="w-4 h-4" />
                     </a>
@@ -161,9 +161,9 @@ export default function App() {
               </div>
             </div>
 
-            <div className="bg-green-50 p-4 rounded-xl border border-green-100 flex items-center gap-3">
-              <CheckCircle2 className="w-5 h-5 text-green-600" />
-              <p className="text-green-800 text-sm font-medium">Une fois les deux outils installés, clique sur "Suivant".</p>
+            <div className="bg-blue-50 p-4 rounded-xl border border-blue-100 flex items-center gap-3">
+              <CheckCircle2 className="w-5 h-5 text-blue-600" />
+              <p className="text-blue-800 text-sm font-medium">Une fois les deux outils installés, clique sur "Suivant".</p>
             </div>
           </div>
         );
@@ -179,20 +179,20 @@ export default function App() {
             <div className="space-y-6">
               <div className="bg-white p-6 rounded-2xl border border-gray-100">
                 <h3 className="text-xl font-bold text-gray-900 flex items-center gap-2">
-                  <span className="bg-green-100 text-green-700 px-2 py-1 rounded text-sm">1</span> Node.js (Version LTS)
+                  <span className="bg-blue-100 text-blue-700 px-2 py-1 rounded text-sm">1</span> Node.js (Version LTS)
                 </h3>
                 <p className="text-gray-600 mt-2">Requis pour faire tourner Claude Code et de nombreux outils modernes.</p>
                 <a 
                   href="https://nodejs.org/" 
                   target="_blank" 
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 mt-3 text-indigo-600 font-semibold hover:underline"
+                  className="inline-flex items-center gap-2 mt-3 text-blue-700 font-semibold hover:underline"
                 >
                   Installer Node.js LTS <ExternalLink className="w-4 h-4" />
                 </a>
                 
-                <div className="mt-4 bg-gray-900 rounded-xl p-4 relative group">
-                  <code className="text-green-400 font-mono">node -v</code>
+                <div className="mt-4 bg-slate-900 rounded-xl p-4 relative group">
+                  <code className="text-blue-400 font-mono">node -v</code>
                   <button 
                     onClick={() => copyToClipboard('node -v', 'node-v')}
                     className="absolute right-4 top-4 text-gray-400 hover:text-white transition-colors"
@@ -212,7 +212,7 @@ export default function App() {
                   href="https://git-scm.com/" 
                   target="_blank" 
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 mt-3 text-indigo-600 font-semibold hover:underline"
+                  className="inline-flex items-center gap-2 mt-3 text-blue-700 font-semibold hover:underline"
                 >
                   Installer Git <ExternalLink className="w-4 h-4" />
                 </a>
@@ -236,8 +236,8 @@ export default function App() {
             <div className="space-y-6">
               <div className="bg-white p-6 rounded-2xl border border-gray-100">
                 <h3 className="text-lg font-bold text-gray-900 mb-4">1. Installation</h3>
-                <div className="bg-gray-900 rounded-xl p-4 relative group">
-                  <code className="text-green-400 font-mono break-all">{installCmd}</code>
+                <div className="bg-slate-900 rounded-xl p-4 relative group">
+                  <code className="text-blue-400 font-mono break-all">{installCmd}</code>
                   <button 
                     onClick={() => copyToClipboard(installCmd, 'install-claude')}
                     className="absolute right-4 top-4 text-gray-400 hover:text-white transition-colors"
@@ -258,8 +258,8 @@ export default function App() {
 
               <div className="bg-white p-6 rounded-2xl border border-gray-100">
                 <h3 className="text-lg font-bold text-gray-900 mb-4">3. Vérification</h3>
-                <div className="bg-gray-900 rounded-xl p-4 relative group">
-                  <code className="text-green-400 font-mono">claude --help</code>
+                <div className="bg-slate-900 rounded-xl p-4 relative group">
+                  <code className="text-blue-400 font-mono">claude --help</code>
                   <button 
                     onClick={() => copyToClipboard('claude --help', 'claude-help')}
                     className="absolute right-4 top-4 text-gray-400 hover:text-white transition-colors"
@@ -289,7 +289,7 @@ export default function App() {
                   href="https://n8n.io/docs/getting-started/installation/desktop/" 
                   target="_blank" 
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 mt-4 text-indigo-600 font-semibold hover:underline"
+                  className="inline-flex items-center gap-2 mt-4 text-blue-700 font-semibold hover:underline"
                 >
                   Télécharger n8n Desktop <ExternalLink className="w-4 h-4" />
                 </a>
@@ -319,8 +319,8 @@ export default function App() {
               <p className="text-gray-600 mt-2">Tu es prêt pour la formation. Voici ton récapitulatif à montrer au formateur.</p>
             </header>
 
-            <div className="bg-white p-8 rounded-3xl border-2 border-indigo-100 shadow-xl space-y-6">
-              <h3 className="text-2xl font-black text-indigo-900 uppercase tracking-tight border-b pb-4">Checklist de Validation</h3>
+            <div className="bg-white p-8 rounded-3xl border-2 border-blue-100 shadow-xl space-y-6">
+              <h3 className="text-2xl font-black text-blue-900 uppercase tracking-tight border-b pb-4">Checklist de Validation</h3>
               
               <ul className="space-y-4">
                 {[
@@ -332,8 +332,8 @@ export default function App() {
                   "n8n Desktop installé"
                 ].map((item, i) => (
                   <li key={i} className="flex items-center gap-3 text-lg text-gray-700">
-                    <div className="bg-green-100 p-1 rounded-full">
-                      <Check className="w-5 h-5 text-green-600" />
+                    <div className="bg-blue-100 p-1 rounded-full">
+                      <Check className="w-5 h-5 text-blue-600" />
                     </div>
                     {item}
                   </li>
@@ -341,8 +341,8 @@ export default function App() {
               </ul>
 
               <div className="pt-6">
-                <div className="bg-indigo-900 text-white p-6 rounded-2xl">
-                  <p className="text-indigo-200 text-sm uppercase font-bold tracking-widest mb-1">Statut</p>
+                <div className="bg-blue-900 text-white p-6 rounded-2xl">
+                  <p className="text-blue-200 text-sm uppercase font-bold tracking-widest mb-1">Statut</p>
                   <p className="text-2xl font-bold">PRÊT POUR L'IA & L'AUTOMATISATION 🚀</p>
                 </div>
               </div>
@@ -350,7 +350,7 @@ export default function App() {
 
             <button 
               onClick={() => setCurrentStep(0)}
-              className="text-indigo-600 font-semibold hover:underline"
+              className="text-blue-700 font-semibold hover:underline"
             >
               Recommencer le parcours
             </button>
@@ -363,15 +363,18 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#F8F9FC] text-gray-900 font-sans selection:bg-indigo-100 selection:text-indigo-900">
+    <div className="min-h-screen bg-[#F0F4F8] text-slate-900 font-sans selection:bg-blue-100 selection:text-blue-900">
       {/* Sidebar / Navigation */}
-      <div className="fixed left-0 top-0 h-full w-20 md:w-64 bg-white border-r border-gray-200 hidden sm:flex flex-col">
-        <div className="p-6 border-b border-gray-100">
+      <div className="fixed left-0 top-0 h-full w-20 md:w-64 bg-white border-r border-slate-200 hidden sm:flex flex-col">
+        <div className="p-6 border-b border-slate-100">
           <div className="flex items-center gap-3">
-            <div className="bg-indigo-600 p-2 rounded-lg">
+            <div className="bg-gradient-to-br from-[#1a237e] via-[#3949ab] to-[#7986cb] p-2 rounded-lg shadow-md">
               <Workflow className="w-6 h-6 text-white" />
             </div>
-            <span className="font-bold text-xl hidden md:block">Onboarder-AI</span>
+            <div className="hidden md:block">
+              <span className="font-black text-xl text-[#1a237e] tracking-tighter">DYNIA</span>
+              <p className="text-[10px] font-bold text-slate-400 uppercase leading-none">Academy</p>
+            </div>
           </div>
         </div>
         
@@ -382,13 +385,13 @@ export default function App() {
               onClick={() => step.id <= currentStep && setCurrentStep(step.id)}
               className={`w-full flex items-center gap-3 p-3 rounded-xl transition-all ${
                 currentStep === step.id 
-                  ? 'bg-indigo-50 text-indigo-600 font-bold' 
+                  ? 'bg-blue-50 text-blue-700 font-bold' 
                   : step.id < currentStep 
-                    ? 'text-gray-400 hover:bg-gray-50' 
-                    : 'text-gray-300 cursor-not-allowed'
+                    ? 'text-slate-400 hover:bg-slate-50' 
+                    : 'text-slate-300 cursor-not-allowed'
               }`}
             >
-              <div className={`p-2 rounded-lg ${currentStep === step.id ? 'bg-indigo-100' : 'bg-transparent'}`}>
+              <div className={`p-2 rounded-lg ${currentStep === step.id ? 'bg-blue-100' : 'bg-transparent'}`}>
                 {step.icon}
               </div>
               <div className="text-left hidden md:block">
@@ -399,8 +402,8 @@ export default function App() {
           ))}
         </nav>
 
-        <div className="p-6 border-t border-gray-100">
-          <p className="text-[10px] text-gray-400 font-medium uppercase tracking-widest">Formation 2024</p>
+        <div className="p-6 border-t border-slate-100">
+          <p className="text-[10px] text-slate-400 font-medium uppercase tracking-widest">Dynia Academy</p>
         </div>
       </div>
 
@@ -421,16 +424,16 @@ export default function App() {
 
           {/* Navigation Buttons (Bottom) */}
           {currentStep > 0 && currentStep < STEPS.length - 1 && (
-            <div className="mt-12 flex items-center justify-between pt-8 border-t border-gray-200">
+            <div className="mt-12 flex items-center justify-between pt-8 border-t border-slate-200">
               <button 
                 onClick={handleBack}
-                className="text-gray-500 font-semibold hover:text-gray-900 transition-colors"
+                className="text-slate-500 font-semibold hover:text-slate-900 transition-colors"
               >
                 Retour
               </button>
               <button 
                 onClick={handleNext}
-                className="bg-indigo-600 text-white px-8 py-3 rounded-xl font-bold hover:bg-indigo-700 transition-all shadow-lg shadow-indigo-200 flex items-center gap-2"
+                className="bg-blue-700 text-white px-8 py-3 rounded-xl font-bold hover:bg-blue-800 transition-all shadow-lg shadow-blue-100 flex items-center gap-2"
               >
                 Étape suivante <ChevronRight className="w-5 h-5" />
               </button>
@@ -442,7 +445,7 @@ export default function App() {
             <div className="mt-16">
               <button 
                 onClick={() => setShowErrorHelp(!showErrorHelp)}
-                className="flex items-center gap-2 text-red-500 text-sm font-semibold hover:bg-red-50 px-3 py-2 rounded-lg transition-colors"
+                className="flex items-center gap-2 text-blue-600 text-sm font-semibold hover:bg-blue-50 px-3 py-2 rounded-lg transition-colors"
               >
                 <AlertCircle className="w-4 h-4" /> Un problème ? Une erreur dans le terminal ?
               </button>
@@ -455,16 +458,16 @@ export default function App() {
                     exit={{ height: 0, opacity: 0 }}
                     className="overflow-hidden"
                   >
-                    <div className="mt-4 p-6 bg-white border-2 border-red-100 rounded-2xl space-y-4">
-                      <p className="text-gray-700 font-medium">Copie-colle ton erreur ici, je vais t'aider :</p>
+                    <div className="mt-4 p-6 bg-white border-2 border-blue-50 rounded-2xl space-y-4">
+                      <p className="text-slate-700 font-medium">Copie-colle ton erreur ici, je vais t'aider :</p>
                       <textarea 
                         value={errorText}
                         onChange={(e) => setErrorText(e.target.value)}
                         placeholder="Ex: command not found: claude..."
-                        className="w-full h-32 p-4 bg-gray-50 border border-gray-200 rounded-xl font-mono text-sm focus:ring-2 focus:ring-red-500 focus:border-transparent outline-none"
+                        className="w-full h-32 p-4 bg-slate-50 border border-slate-200 rounded-xl font-mono text-sm focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none"
                       />
                       {errorText && (
-                        <div className="bg-red-50 p-4 rounded-xl text-red-800 text-sm">
+                        <div className="bg-blue-50 p-4 rounded-xl text-blue-900 text-sm">
                           <p className="font-bold mb-1">Analyse de l'erreur :</p>
                           <p>
                             {errorText.toLowerCase().includes('command not found') 
